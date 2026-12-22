@@ -1,0 +1,6 @@
+rule,records,exceptions,exception_rate_pct,pass_rate_pct
+Completeness: counterparty LEI present,20000,717,3.58,96.42
+Validity: currency in ISO list,20000,241,1.2,98.8
+Validity: notional positive,20000,155,0.78,99.22
+Consistency: settlement on/after trade,20000,112,0.56,99.44
+Uniqueness: trade_id unique,20000,61,0.3,99.7

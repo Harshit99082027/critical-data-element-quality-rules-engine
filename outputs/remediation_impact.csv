@@ -1,0 +1,2 @@
+project,finding_fail_pct,action,impact_fail_pct_after_lei_fix,exceptions_removed
+CDE,6.32,LEI backfill/enrichment at FEED_C plus reject gate,2.81,703
